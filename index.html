@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vault Zero</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background:
+          radial-gradient(circle at top, #1f2f1f 0%, #090d09 45%, #030403 100%);
+        color: #d2ffd0;
+        font-family: "Courier New", monospace;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+      }
+
+      main {
+        width: min(100vw, 960px);
+        padding: 24px;
+        box-sizing: border-box;
+        display: grid;
+        gap: 16px;
+      }
+
+      .frame {
+        display: grid;
+        justify-items: center;
+        gap: 12px;
+      }
+
+      canvas {
+        width: min(100%, 864px);
+        aspect-ratio: 2 / 1;
+        image-rendering: pixelated;
+        border: 1px solid rgba(210, 255, 208, 0.35);
+        box-shadow:
+          0 0 0 1px rgba(130, 255, 120, 0.12),
+          0 20px 40px rgba(0, 0, 0, 0.45),
+          0 0 48px rgba(120, 255, 140, 0.08);
+        background: #020302;
+      }
+
+      .status {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        font-size: 14px;
+        opacity: 0.84;
+      }
+
+      .status strong {
+        color: #f1fff0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="frame">
+        <canvas id="preview" width="576" height="288"></canvas>
+        <div class="status">
+          <div><strong>Controls</strong> click forward, double-click back</div>
+          <div><strong>Turns</strong> swipe up left, swipe down right</div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

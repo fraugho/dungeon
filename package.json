@@ -1,0 +1,11 @@
+{
+  "name": "game",
+  "version": "0.1.6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "pack": "../flash/node_modules/.bin/evenhub pack app.json dist -o vault-zero.ehpk",
+    "start": "node server.js"
+  }
+}
